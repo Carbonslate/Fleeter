@@ -1,0 +1,37 @@
+{
+  "name": "carbonslate-fleet",
+  "productName": "Carbonslate Fleet",
+  "version": "1.0.0",
+  "description": "Carbonslate Fleet Web Browser",
+  "main": "src/main.js",
+  "author": "Carbonslate",
+  "private": true,
+  "devDependencies": {
+    "electron": "45.5.0",
+    "electron-builder": "^26.0.0",
+    "electronmon": "^2.0.0"
+  },
+  "build": {
+    "appId": "com.carbonslate.fleet",
+    "productName": "Carbonslate Fleet",
+    "directories": {
+      "output": "out/Release"
+    },
+    "win": {
+      "target": "nsis"
+    },
+    "nsis": {
+      "oneClick": false,
+      "perMachine": false,
+      "allowToChangeInstallationDirectory": true
+    },
+    "publish": {
+      "provider": "github",
+      "owner": "Carbonslate",
+      "repo": "Fleeter"
+    }
+  },
+  "dependencies": {
+    "electron-updater": "^6.8.11"
+  }
+}
